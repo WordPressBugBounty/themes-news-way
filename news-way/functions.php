@@ -86,6 +86,11 @@ require( get_stylesheet_directory() . '/hooks/hook-header-section.php' );
 			'default-text-color'	=> '#fff'
 		);
 		add_theme_support( 'custom-header', $args );
+
+		add_theme_support( 'title-tag' );
+
+		// Add default posts and comments RSS feed links to head.
+		add_theme_support( 'automatic-feed-links' );
 } 
 add_action( 'after_setup_theme', 'newsway_theme_setup' );
 

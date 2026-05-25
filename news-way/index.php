@@ -19,7 +19,7 @@ get_header(); ?>
                     $newsup_content_layout = esc_attr(get_theme_mod('newsup_content_layout','align-content-right'));
                     if($newsup_content_layout == "align-content-left")
                     { ?>
-                    <aside class="col-md-4">
+                    <aside class="col-md-4 sidebar-sticky">
                         <?php get_sidebar();?>
                     </aside>
                     <?php } ?>
@@ -35,7 +35,7 @@ get_header(); ?>
                     <!--/col-md-8-->
                     <?php if($newsup_content_layout == "align-content-right") { ?>
                     <!--col-md-4-->
-                    <aside class="col-md-4">
+                    <aside class="col-md-4 sidebar-sticky">
                         <?php get_sidebar();?>
                     </aside>
                     <!--/col-md-4-->

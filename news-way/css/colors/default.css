@@ -747,7 +747,7 @@ footer .mg-posts-modul-6 .mg-sec-top-post p{ color: #000; }
 
 footer .mg-posts-modul-6 .mg-sec-top-post .mg-blog-meta a{ color: #000; }	
 
-footer .mg-posts-modul-6 .mg-sec-top-post .mg-blog-meta a:hover{color: #1151d3;}
+footer .mg-posts-modul-6 .mg-sec-top-post .mg-blog-meta a:hover{color: #d10014;}
 
 .ta_upscr {
 	background: #d10014;
@@ -898,4 +898,22 @@ div.wpforms-container-full .wpforms-form button[type=submit], div.wpforms-contai
     background: #d10014;
     color: #fff;
     border-color: #d10014;
+}
+
+footer .mg-widget, footer .mg-widget a {
+    color: #fff;
+}
+.wp-block-search .wp-block-search__label::after, .mg-widget .wp-block-group h2::after {
+    background-color: #d10014;
+}
+footer .mg-widget h6 {
+    background: #d10014;
+    color: #fff;
+}
+footer .mg-widget h6::before {
+    border-left-color: #d10014;
+    border-color: transparent transparent transparent #d10014;
+}
+footer .mg-widget h6::after {
+    background-color: #d10014;
 }

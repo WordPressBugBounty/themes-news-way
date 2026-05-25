@@ -1,11 +1,11 @@
 ﻿=== News-Way ===
 Contributors: Themeansar
 Tags: blog, portfolio, news, grid-Layout, one-column, two-columns, three-columns, flexible-header, left-sidebar, right-sidebar, custom-background, custom-colors, custom-logo, custom-menu, featured-images, footer-widgets, full-width-template, post-formats, rtl-language-support, theme-options, sticky-post, threaded-comments, translation-ready, block-styles, wide-blocks
-Tested up to: 6.4.2
-Requires PHP: 7.0
-Requires at least: 5.4
-Stable tag: 2.1
-Version: 2.1
+Tested up to: 6.8
+Requires PHP: 7.4
+Requires at least: 6.7
+Stable tag: 2.2
+Version: 2.2
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -109,3 +109,6 @@ News-way includes support for WooCommerce and Contact From 7.
 
 = 2.1 =
 * Added Twitter X.
+
+= 2.2 =
+* Fixed styling issue.
